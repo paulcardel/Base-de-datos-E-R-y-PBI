@@ -1,0 +1,631 @@
+[
+  {
+    "id": "BD01",
+    "titulo": "Diseño conceptual y modelo relacional",
+    "paginas": "—",
+    "temas": [
+      "Entidad e instancia",
+      "atributo y dominio",
+      "relación E-R y relación matemática",
+      "Chen y pata de cuervo",
+      "cardinalidad y participación",
+      "atributo multivaluado, derivado y compuesto",
+      "entidad débil",
+      "generalización y especialización",
+      "claves candidatas, primaria y foránea",
+      "transformación E-R a tablas",
+      "dependencias funcionales",
+      "1FN, 2FN, 3FN",
+      "anomalías y descomposición"
+    ],
+    "archivo": "modulos/BD01.md",
+    "recursos": [
+      "datos/DICCIONARIO.md",
+      "sql/01_esquema_postgresql.sql",
+      "visuales/estrella.svg"
+    ],
+    "fuentes": [
+      "Priscila Cedillo O., Diseño de Base de Datos – Parte I (2022–2023), PDF aportado: secciones E-R, reducción y normalización.",
+      "https://www.postgresql.org/docs/18/ddl-constraints.html"
+    ]
+  },
+  {
+    "id": "BD02",
+    "titulo": "Álgebra relacional y SQL",
+    "paginas": "—",
+    "temas": [
+      "selección, proyección",
+      "producto cartesiano",
+      "unión, intersección, diferencia",
+      "renombramiento",
+      "JOIN interno y externo",
+      "SQL SELECT, FROM, WHERE",
+      "DISTINCT, ORDER BY",
+      "AND, OR, NOT, LIKE, IN, BETWEEN",
+      "NULL y lógica ternaria",
+      "GROUP BY, HAVING, COUNT, SUM, AVG",
+      "subconsultas, EXISTS",
+      "CTE, ventanas",
+      "DDL, DML, DCL, transacciones",
+      "dialectos Access y PostgreSQL"
+    ],
+    "archivo": "modulos/BD02.md",
+    "recursos": [
+      "sql/03_consultas.sql",
+      "sql/05_controles.sql",
+      "datos/controles.json"
+    ],
+    "fuentes": [
+      "Priscila Cedillo O., Algebra Relacional y SQL (2022–2023), PDF aportado; práctica Oracle no se reutiliza como PostgreSQL.",
+      "https://www.postgresql.org/docs/18/tutorial-sql.html",
+      "https://www.postgresql.org/docs/18/queries.html"
+    ]
+  },
+  {
+    "id": "BD03",
+    "titulo": "PostgreSQL y pgAdmin",
+    "paginas": "—",
+    "temas": [
+      "instalar PostgreSQL y pgAdmin",
+      "servidor, puerto, host, database, esquema",
+      "registro de servidor y autenticación",
+      "Query Tool, Object Explorer, Data Output",
+      "CREATE DATABASE y CREATE SCHEMA",
+      "tipos, constraints, PK/FK",
+      "carga INSERT y CSV",
+      "vistas, índices, EXPLAIN",
+      "roles de lectura",
+      "backup restore",
+      "transacciones",
+      "diagnóstico conexión"
+    ],
+    "archivo": "modulos/BD03.md",
+    "recursos": [
+      "sql/01_esquema_postgresql.sql",
+      "sql/02_carga_canonica.sql",
+      "sql/03_consultas.sql",
+      "sql/04_vistas_bi.sql",
+      "sql/05_controles.sql",
+      "sql/06_caso_extendido.sql",
+      "visuales/pgadmin_query.svg",
+      "sql/07_validacion_postgresql.sql"
+    ],
+    "fuentes": [
+      "https://www.postgresql.org/docs/18/tutorial.html",
+      "https://www.postgresql.org/docs/18/backup.html",
+      "https://www.pgadmin.org/docs/pgadmin4/latest/server_dialog.html",
+      "https://www.pgadmin.org/docs/pgadmin4/latest/query_tool.html",
+      "https://www.pgadmin.org/docs/pgadmin4/latest/backup_dialog.html"
+    ]
+  },
+  {
+    "id": "BD04",
+    "titulo": "De OLTP a BI y modelo dimensional",
+    "paginas": "—",
+    "temas": [
+      "Business Intelligence",
+      "OLTP vs OLAP",
+      "ETL y ELT",
+      "data warehouse y data mart",
+      "hechos, dimensiones, granularidad",
+      "KPI y trazabilidad",
+      "PostgreSQL a Power BI",
+      "seguridad, refresh y controles"
+    ],
+    "archivo": "modulos/BD04.md",
+    "recursos": [
+      "datos/DICCIONARIO.md",
+      "sql/04_vistas_bi.sql",
+      "sql/05_controles.sql",
+      "codigo/medidas_dax.md",
+      "visuales/estrella.svg"
+    ],
+    "fuentes": [
+      "Bisbé York, cap. 1, 5–6 y 16; puente didáctico original.",
+      "https://learn.microsoft.com/es-es/power-bi/guidance/star-schema",
+      "https://learn.microsoft.com/es-es/power-query/connectors/postgresql"
+    ]
+  },
+  {
+    "id": "PBI01",
+    "titulo": "Introducción a Power BI",
+    "paginas": "18–23",
+    "temas": [
+      "antecedentes Excel, Power Pivot y SQL Server BI (19)",
+      "Desktop, Service, Mobile (19–22)",
+      "flujo de trabajo (21)",
+      "roles de diseño, administración y consumo (22–23)"
+    ],
+    "archivo": "modulos/PBI01.md",
+    "recursos": [
+      "modulos/BD04.md",
+      "datos/DICCIONARIO.md",
+      "guias/PBI01.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/fundamentals/power-bi-overview"
+    ],
+    "alias_ampliados": [
+      "arquitectura",
+      "Desktop vs Service vs Mobile",
+      "consumidor, diseñador, administrador",
+      "Power Pivot",
+      "Power Platform"
+    ]
+  },
+  {
+    "id": "PBI02",
+    "titulo": "Power BI Desktop y su entorno",
+    "paginas": "24–34",
+    "temas": [
+      "descarga e inicio (25–27)",
+      "vistas Informe, Datos/Tabla y Modelo (29–31)",
+      "cinta, paneles, Transformar datos (31–33)",
+      "versión, configuración y sesión (33–34)"
+    ],
+    "archivo": "modulos/PBI02.md",
+    "recursos": [
+      "modulos/PBI03.md",
+      "visuales/power_query.svg",
+      "guias/PBI02.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/fundamentals/desktop-get-the-desktop",
+      "https://learn.microsoft.com/es-es/power-bi/fundamentals/desktop-getting-started"
+    ],
+    "alias_ampliados": [
+      "vista Informe, tabla/datos, modelo",
+      "cinta",
+      "panel Datos/Campos",
+      "configuración regional",
+      "versión",
+      "iniciar sesión",
+      "Editor de Power Query"
+    ]
+  },
+  {
+    "id": "PBI03",
+    "titulo": "Orígenes y conexiones",
+    "paginas": "35–62",
+    "temas": [
+      "panel Consultas, vista previa y pasos (36–40)",
+      "CSV, TXT, Excel, carpetas, múltiples archivos (41–47)",
+      "web y tablas por ejemplo (47–49)",
+      "modelos semánticos, flujos, Azure (49–52)",
+      "bases relacionales y expansión (52–54)",
+      "Importar, DirectQuery, conexión dinámica, compuesto (54–55)",
+      "plegado, diagnóstico, errores (55–57)",
+      "orígenes, parámetros y privacidad (57–61)",
+      "aplicar cambios (61–62)",
+      "conector PostgreSQL (extensión)"
+    ],
+    "archivo": "modulos/PBI03.md",
+    "recursos": [
+      "modulos/BD03.md",
+      "codigo/conexion_postgresql.m",
+      "datos/DICCIONARIO.md",
+      "visuales/power_query.svg",
+      "guias/PBI03.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-query/connectors/postgresql",
+      "https://learn.microsoft.com/es-es/power-query/power-query-folding",
+      "https://learn.microsoft.com/es-es/power-bi/connect-data/desktop-use-directquery",
+      "https://learn.microsoft.com/es-es/power-query/privacy-levels"
+    ],
+    "alias_ampliados": [
+      "CSV y TXT, Excel hoja/tabla/rango, carpeta, web, modelos semánticos publicados, dataflows, Azure",
+      "conexión dinámica, compuesto",
+      "plegado, privacidad, parámetros, credenciales, consulta nativa, errores por fila/paso"
+    ]
+  },
+  {
+    "id": "PBI04",
+    "titulo": "Transformación y lenguaje M",
+    "paginas": "63–97",
+    "temas": [
+      "limpieza, espacios, nulos, columnas innecesarias (64–66)",
+      "extraer texto y columna desde ejemplos (67–70)",
+      "duplicados y agrupar (70–71)",
+      "tipos y cultura, fechas y encabezados (71–77)",
+      "columnas condicionales, fechas, rangos (77–81)",
+      "unpivot, pivot, transponer, dividir, combinar columnas (81–87)",
+      "merge, anti join y append, Excel múltiple (87–94)",
+      "referencia vs duplicar (94–95)",
+      "Editor avanzado, consulta en blanco, carga y carpetas (95–97)"
+    ],
+    "archivo": "modulos/PBI04.md",
+    "recursos": [
+      "codigo/power_query_recetas.md",
+      "datos/practica_power_query.csv",
+      "datos/DICCIONARIO.md",
+      "guias/PBI04.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-query/power-query-what-is-power-query",
+      "https://learn.microsoft.com/es-es/power-query/unpivot-column",
+      "https://learn.microsoft.com/es-es/power-query/merge-queries-overview",
+      "https://learn.microsoft.com/es-es/power-query/append-queries"
+    ],
+    "alias_ampliados": [
+      "recortar, reemplazar, rellenar, quitar filas, columna por ejemplos",
+      "cultura, fecha/hora, duración, cabeceras, columna condicional, rangos",
+      "pivot/unpivot, transponer, dividir en filas/columnas, combinar columnas",
+      "merge/append, anti join, referencia/duplicar, carga, consulta en blanco, editor avanzado"
+    ]
+  },
+  {
+    "id": "PBI05",
+    "titulo": "Modelo tabular",
+    "paginas": "98–108",
+    "temas": [
+      "tablas, columnas, granularidad y cardinalidad de columnas (99–101)",
+      "relaciones, cardinalidad y filtro (101–105)",
+      "propiedades del modelo (105–108)"
+    ],
+    "archivo": "modulos/PBI05.md",
+    "recursos": [
+      "datos/DICCIONARIO.md",
+      "visuales/estrella.svg",
+      "codigo/medidas_dax.md",
+      "guias/PBI05.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/transform-model/desktop-relationships-understand",
+      "https://learn.microsoft.com/es-es/power-bi/transform-model/desktop-create-and-manage-relationships"
+    ],
+    "alias_ampliados": [
+      "grano, tipos de tablas, cardinalidad de columna vs relación, filtro cruzado, propiedades, relación activa/inactiva"
+    ]
+  },
+  {
+    "id": "PBI06",
+    "titulo": "Optimización del modelo",
+    "paginas": "109–126",
+    "temas": [
+      "tabla única, copo de nieve, estrella (110–113)",
+      "diagnóstico de rendimiento (113–114)",
+      "transformar tabla única/copo a estrella (114–116)",
+      "relación 1:1 (116–118)",
+      "dimensiones de roles (118–119)",
+      "jerarquía padre-hijo (119–120)",
+      "filtro bidireccional (120)",
+      "calendario, fecha automática y marcado (120–124)",
+      "principios de diseño (124–126)"
+    ],
+    "archivo": "modulos/PBI06.md",
+    "recursos": [
+      "modulos/BD04.md",
+      "visuales/estrella.svg",
+      "codigo/power_query_recetas.md",
+      "codigo/medidas_dax.md",
+      "guias/PBI06.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/guidance/star-schema",
+      "https://learn.microsoft.com/es-es/power-bi/guidance/relationships-bidirectional-filtering",
+      "https://learn.microsoft.com/es-es/power-bi/transform-model/desktop-date-tables"
+    ],
+    "alias_ampliados": [
+      "tabla plana, estrella, copo",
+      "dimensión de rol, 1:1, jerarquía padre-hijo, dirección de filtro",
+      "rendimiento, tabla calendario y fecha automática"
+    ]
+  },
+  {
+    "id": "PBI07",
+    "titulo": "Fundamentos de DAX",
+    "paginas": "127–134",
+    "temas": [
+      "expresiones, referencias (128–130)",
+      "formato, comentarios, operadores, funciones (130–132)",
+      "variables VAR RETURN (131–132)",
+      "columna calculada, medida y tabla calculada (132–134)"
+    ],
+    "archivo": "modulos/PBI07.md",
+    "recursos": [
+      "codigo/medidas_dax.md",
+      "datos/controles.json",
+      "guias/PBI07.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/dax/dax-overview",
+      "https://learn.microsoft.com/es-es/dax/dax-function-reference"
+    ],
+    "alias_ampliados": [
+      "sintaxis DAX, comentarios, operadores, funciones, VAR/RETURN",
+      "columnas/medidas/tablas calculadas"
+    ]
+  },
+  {
+    "id": "PBI08",
+    "titulo": "Medidas base y reutilización",
+    "paginas": "135–143",
+    "temas": [
+      "agregaciones implícitas vs medidas explícitas (136–137)",
+      "agregados una columna (138)",
+      "iteración varias columnas (139)",
+      "varias tablas y RELATED (140)",
+      "reutilizar medidas (141–142)",
+      "DIVIDE y ausencia de datos (143)"
+    ],
+    "archivo": "modulos/PBI08.md",
+    "recursos": [
+      "codigo/medidas_dax.md",
+      "datos/controles.json",
+      "guias/PBI08.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/dax/sumx-function-dax",
+      "https://learn.microsoft.com/es-es/dax/divide-function-dax",
+      "https://learn.microsoft.com/es-es/dax/related-function-dax"
+    ],
+    "alias_ampliados": [
+      "agregados implícitos/medidas explícitas",
+      "SUM, COUNTROWS, DISTINCTCOUNT, SUMX, RELATED, DIVIDE, medidas reutilizadas"
+    ]
+  },
+  {
+    "id": "PBI09",
+    "titulo": "Contextos, CALCULATE y filtros",
+    "paginas": "144–175",
+    "temas": [
+      "contexto de filtro visual y DAX (145–147)",
+      "contexto de fila e iteradores (147)",
+      "CALCULATE y transición de contexto (147–149)",
+      "comparaciones y totales (149–155)",
+      "FILTER y panel de filtro (155–159)",
+      "IN, AND, OR, ranking (159–162)",
+      "ALL, REMOVEFILTERS, KEEPFILTERS (162–164)",
+      "integridad y fila BLANK (164–168)",
+      "orden y filtros (168–169)",
+      "relaciones de fecha (169–171)",
+      "USERELATIONSHIP (171–172)",
+      "orden de argumentos y dimensiones de roles (172–175)"
+    ],
+    "archivo": "modulos/PBI09.md",
+    "recursos": [
+      "codigo/medidas_dax.md",
+      "datos/controles.json",
+      "modulos/PBI05.md",
+      "guias/PBI09.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/dax/calculate-function-dax",
+      "https://learn.microsoft.com/es-es/dax/filter-function-dax",
+      "https://learn.microsoft.com/es-es/dax/userelationship-function-dax",
+      "https://learn.microsoft.com/es-es/dax/rankx-function-dax"
+    ],
+    "alias_ampliados": [
+      "contextos, transición, CALCULATE, FILTER, IN, &&, ||, ALL, ALLSELECTED, REMOVEFILTERS, KEEPFILTERS, RANKX, total matriz, orden, fila desconocida, USERELATIONSHIP, filtros en dimensiones de rol"
+    ]
+  },
+  {
+    "id": "PBI10",
+    "titulo": "Inteligencia de tiempos",
+    "paginas": "176–197",
+    "temas": [
+      "calendario con Power Query y DAX (177–181)",
+      "YTD y YTD año anterior (182–185)",
+      "acumulados, medias móviles (185–187)",
+      "rangos de fecha (187–188)",
+      "mismo período y períodos anteriores (188–190)",
+      "crecimiento y niveles de jerarquía (190–194)",
+      "parámetros de hipótesis (194–197)"
+    ],
+    "archivo": "modulos/PBI10.md",
+    "recursos": [
+      "codigo/medidas_dax.md",
+      "codigo/power_query_recetas.md",
+      "datos/controles.json",
+      "guias/PBI10.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/dax/datesytd-function-dax",
+      "https://learn.microsoft.com/es-es/dax/sameperiodlastyear-function-dax",
+      "https://learn.microsoft.com/es-es/dax/datesinperiod-function-dax",
+      "https://learn.microsoft.com/es-es/power-bi/transform-model/desktop-date-tables"
+    ],
+    "alias_ampliados": [
+      "calendario, YTD, YTD anterior, acumulado móvil, media móvil, DATESBETWEEN, SAMEPERIODLASTYEAR, crecimiento, jerarquías, hipótesis"
+    ]
+  },
+  {
+    "id": "PBI11",
+    "titulo": "Modelo, visualizaciones y DAX",
+    "paginas": "198–221",
+    "temas": [
+      "relación ausente, columna errónea, coincidencia casual y tipo incompatible (200–208)",
+      "orden funcional (208–209)",
+      "categoría ubicación e imagen (209–212)",
+      "no resumir identificadores y agregados (212–214)",
+      "tipo y formato (214–215)",
+      "ocultar objetos (215–218)",
+      "jerarquías visuales y del modelo (218–221)"
+    ],
+    "archivo": "modulos/PBI11.md",
+    "recursos": [
+      "datos/DICCIONARIO.md",
+      "codigo/medidas_dax.md",
+      "visuales/estrella.svg",
+      "guias/PBI11.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/transform-model/desktop-create-and-manage-relationships",
+      "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-sort-by-column"
+    ],
+    "alias_ampliados": [
+      "relación inexistente, clave incorrecta con coincidencia accidental, tipos incompatibles, orden funcional, categoría geográfica/imagen, no resumir identificadores, formato, ocultar, jerarquías"
+    ]
+  },
+  {
+    "id": "PBI12",
+    "titulo": "Visualizaciones y sus propiedades",
+    "paginas": "222–270",
+    "temas": [
+      "páginas y objetos (223–225)",
+      "elección de gráfico (225–228)",
+      "crear, campos, formato, analytics, unidades (228–236)",
+      "tarjeta y tarjetas múltiples (237)",
+      "medidor y KPI (238–239)",
+      "barras, columnas, líneas, áreas y combinados (240–244)",
+      "circular, anillo, treemap (245–247)",
+      "embudo (248)",
+      "tabla, matriz y minigráficos (249–252)",
+      "cascada, cintas, dispersión (253–258)",
+      "mapas (259–264)",
+      "modo enfoque, opciones, colores y formato condicional (265–270)"
+    ],
+    "archivo": "modulos/PBI12.md",
+    "recursos": [
+      "codigo/medidas_dax.md",
+      "datos/controles.json",
+      "modulos/PBI13.md",
+      "guias/PBI12.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-types-for-reports-and-q-and-a",
+      "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-conditional-table-formatting"
+    ],
+    "alias_ampliados": [
+      "páginas y objetos",
+      "campos, formato, Analytics",
+      "tarjeta nueva/clásica/múltiple, KPI y medidor",
+      "barras/columnas, línea/área/combinado, anillo/circular, treemap, embudo, tabla/matriz/minigráfico, cascada, cintas, dispersión, mapa, enfoque, colores condicionales"
+    ]
+  },
+  {
+    "id": "PBI13",
+    "titulo": "Filtros e interacción",
+    "paginas": "271–300",
+    "temas": [
+      "filtrar vs resaltar (272–276)",
+      "editar interacciones (276–277)",
+      "segmentadores texto, numérico, fecha, relativo y selección (277–282)",
+      "sincronizar (282–284)",
+      "panel filtro visual/página/informe (284–288)",
+      "incluir/excluir (288–291)",
+      "drill down (291–294)",
+      "drillthrough (294–297)",
+      "tooltip y página especial (297–300)"
+    ],
+    "archivo": "modulos/PBI13.md",
+    "recursos": [
+      "codigo/medidas_dax.md",
+      "datos/controles.json",
+      "guias/PBI13.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/create-reports/service-reports-visual-interactions",
+      "https://learn.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-slicers",
+      "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-drillthrough"
+    ],
+    "alias_ampliados": [
+      "interacciones, resaltar vs filtrar, filtros visual/página/informe",
+      "segmentadores texto/número/fecha/relativo, selección, sincronización",
+      "incluir/excluir, drill-down, drillthrough, tooltip"
+    ]
+  },
+  {
+    "id": "PBI14",
+    "titulo": "Analítica avanzada",
+    "paginas": "301–371",
+    "temas": [
+      "perfil calidad, distribución y columna (302–306)",
+      "columna y tabla por ejemplos (306–309)",
+      "scripts Python/R (309–312)",
+      "IA de imágenes y texto Azure (312–315)",
+      "clústeres, dispersión y matriz de calor (315–320)",
+      "conclusiones rápidas y de página (320–323)",
+      "visuales R/Python (323–325)",
+      "Analizar aumento/disminución y distribuciones (325–332)",
+      "panel Análisis, estadística y tendencia (333–335)",
+      "previsión y anomalías (335–340)",
+      "simetría y control de calidad (340–343)",
+      "Q&A, sinónimos, esquema lingüístico (343–352)",
+      "influenciadores clave, segmentos (353–358)",
+      "árbol de descomposición y AI (359–362)",
+      "narración inteligente (363–368)",
+      "visuales adicionales (369–371)"
+    ],
+    "archivo": "modulos/PBI14.md",
+    "recursos": [
+      "datos/DICCIONARIO.md",
+      "datos/controles.json",
+      "codigo/analitica_python.py",
+      "guias/PBI14.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/transform-model/desktop-analytics-pane",
+      "https://learn.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-q-and-a",
+      "https://learn.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-key-influencers",
+      "https://learn.microsoft.com/es-es/power-bi/visuals/power-bi-visualization-decomposition-tree"
+    ],
+    "alias_ampliados": [
+      "calidad/distribución/perfil, tablas y columnas por ejemplos, Python/R, servicios de IA de texto e imagen, clústeres, calor, quick insights, analizar variación/distribución, líneas referencia/tendencia, previsión/anomalías, simetría, Q&A/sinónimos, influenciadores, descomposición, narración, AppSource"
+    ]
+  },
+  {
+    "id": "PBI15",
+    "titulo": "Comunicación visual e historias de datos",
+    "paginas": "372–405",
+    "temas": [
+      "storytelling y accesibilidad (373–377)",
+      "configuración, ocultar páginas (377–379)",
+      "diseño, alineación y móvil (379–384)",
+      "botones, estados, acciones (384–388)",
+      "navegador de páginas (388–389)",
+      "elementos estáticos (389–391)",
+      "marcadores, estado, grupos, recorrido, acciones, navegador (391–398)",
+      "panel Selección (398–400)",
+      "temas y personalización (400–405)"
+    ],
+    "archivo": "modulos/PBI15.md",
+    "recursos": [
+      "modulos/PBI12.md",
+      "modulos/PBI13.md",
+      "guias/PBI15.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-accessibility-creating-reports",
+      "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-bookmarks",
+      "https://learn.microsoft.com/es-es/power-bi/create-reports/desktop-report-themes"
+    ],
+    "alias_ampliados": [
+      "storytelling, accesibilidad, tamaño de página, diseño escritorio/móvil, panel Selección, botones/acciones, navegación, marcadores/grupos, temas"
+    ]
+  },
+  {
+    "id": "PBI16",
+    "titulo": "Service, publicación, seguridad y móvil",
+    "paginas": "406–430",
+    "temas": [
+      "Service, panel vs informe (407–408)",
+      "cuenta, licencias y publicar (408–410)",
+      "inicio, panel lateral, Mi área de trabajo y linaje (410–414)",
+      "modelos semánticos, flujos, Excel (414–417)",
+      "gateway, credenciales y actualización (417–418)",
+      "RLS roles y usuarios (418–421)",
+      "crear/explorar/editar/exportar informes (421–423)",
+      "paneles, mosaicos, alertas (423–426)",
+      "colaboración y áreas (426–427)",
+      "Mobile paneles e informes (427–430)"
+    ],
+    "archivo": "modulos/PBI16.md",
+    "recursos": [
+      "datos/DICCIONARIO.md",
+      "modulos/PBI03.md",
+      "codigo/medidas_dax.md",
+      "guias/PBI16.md"
+    ],
+    "fuentes": [
+      "https://learn.microsoft.com/es-es/power-bi/connect-data/service-gateway-onprem",
+      "https://learn.microsoft.com/es-es/power-bi/collaborate-share/service-new-workspaces",
+      "https://learn.microsoft.com/es-es/fabric/security/service-admin-row-level-security",
+      "https://learn.microsoft.com/es-es/power-bi/fundamentals/service-features-license-type"
+    ],
+    "alias_ampliados": [
+      "Service, modelos semánticos, paneles vs informes, licencias/capacidad, áreas de trabajo, linaje, dataflows, Excel, gateway, refresh, RLS, roles, exportación, alertas, colaboración, Mobile"
+    ]
+  }
+]

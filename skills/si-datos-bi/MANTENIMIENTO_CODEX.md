@@ -1,0 +1,11 @@
+# Flujo de actualización con Codex
+1. Abrir Codex con acceso autorizado al repositorio `paulcardel/sistemas-de-informacion`. Seleccionar rama main como base. Pedir cambio concreto y que lea `skills/si-datos-bi/AGENTS.md`, `stable.json` y la release activa.
+2. Crear rama de trabajo `skill/si-datos-bi-vX.Y.Z`; copiar release, preservar anteriores. Actualizar solamente módulos, guías y recursos afectados, y rutas/versiones. Mantener protocolo 1 si posible.
+3. Regenerar inventario con `python skills/si-datos-bi/qa/validate_release.py --refresh --version X.Y.Z`, validar nueva versión con `--version X.Y.Z`; revisar diff. El modo refresh reescribe solo el inventario de la versión indicada, no el canal estable.
+4. Si hay PostgreSQL y permisos, crear una base desechable y ejecutar, en orden, `psql -X -v ON_ERROR_STOP=1 -d <base_prueba> -f <release>/sql/01_esquema_postgresql.sql` y repetir con 02,04,06,07. No usar base real ni contraseña en comando. Validar M/DAX dentro de Desktop, registrar evidencias; si no hay motor dejar pendiente. No confundir QA estático con pruebas de aceptación.
+5. Abrir PR con resumen, fuentes, cambios, pruebas y limitaciones. Solo tras revisión humana, incluir cambio de stable.json a la versión nueva y ejecutar QA sin --version. Hacer merge autorizado. Para revertir, cambiar stable a release anterior compatible, validar y abrir PR. El orquestador consulta stable en nuevo chat o mediante ACTUALIZAR SKILL; chats activos mantienen versión y fichas pueden fijar una anterior. No hace falta reinstalar por cambio de recursos compatible, pero cambios del propio protocolo/skill instalado sí pueden requerir reinstalación.
+
+## Prompt reutilizable para Codex
+> Trabaja exclusivamente en skills/si-datos-bi. Lee AGENTS.md, MANTENIMIENTO_CODEX.md y stable.json. Mejora [tema] con sustento teórico, ejemplo verificable, código copiable y tutorial con capturas oficiales verificadas o reconstrucciones identificadas. No alteres Access/VBA ni datos canónicos. Crea una release nueva, conserva las anteriores, actualiza catálogo y manifiesto, ejecuta QA y las pruebas de motores disponibles, declara pendientes. Prepara una PR para mi revisión; no fusionar ni publicar automáticamente.
+
+Fuente: https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex

@@ -1,0 +1,5 @@
+﻿cliente,ciudad,fecha_texto,importe_texto,enero,febrero
+ Alba ,Cuenca,01/31/2026,24.50,40,50
+ Alba ,Cuenca,01/31/2026,24.50,40,50
+Brisa,Loja,02/15/2026,15.00,10,20
+Cima,Cuenca,invalid,oops,,30
