@@ -4,6 +4,6 @@
   "base_path": "skills/si-datos-bi/v3.1.0",
   "manifest": "manifest.json",
   "min_orchestrator_protocol": 1,
-  "repo": "paulcardel/sistemas-de-informacion",
+  "repo": "paulcardel/Base-de-datos-E-R-y-PBI",
   "ref": "main"
 }

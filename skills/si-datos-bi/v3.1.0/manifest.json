@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "3.1.0",
-  "repo": "paulcardel/sistemas-de-informacion",
+  "repo": "paulcardel/Base-de-datos-E-R-y-PBI",
   "ref": "main",
   "base_path": "skills/si-datos-bi/v3.1.0",
   "master": "SKILL.md",
@@ -76,7 +76,7 @@
     },
     "SKILL.md": {
       "bytes": 5583,
-      "sha256": "fb29af3e93d61460dad2284366f31a6a05d6588b1fb3dd49fa840bea8ea331c3"
+      "sha256": "da50180a1b8483939c8d859ac9633286e61f947cb70bc99fcae3fe3a6f91bd86"
     },
     "VALIDACION.md": {
       "bytes": 1506,
@@ -295,8 +295,8 @@
       "sha256": "ffa04c00cae3eeca0eb595b9954c5a6d72625050bf2f8cc0055a8ad1382ec1e6"
     },
     "orquestador/SKILL.md": {
-      "bytes": 5362,
-      "sha256": "d6ed2294c5915e0737afe30ba41830fd2c65ff732ef255a41e2b87acaad5c83f"
+      "bytes": 5808,
+      "sha256": "63a8cbc786c22c7f2e8f6effe2b346b8628038c9e5846c17588770c547492062"
     },
     "orquestador/references/FALLBACK.md": {
       "bytes": 1460,

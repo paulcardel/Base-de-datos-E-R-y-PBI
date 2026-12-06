@@ -17,7 +17,7 @@ def safe(p,rel):
     check(isinstance(rel,str) and '\\' not in rel and not rel.startswith('/') and '..' not in Path(rel).parts and (p/rel).is_file() and (p/rel).resolve().is_relative_to(p.resolve()),f'Ruta inválida: {rel}')
 def validate(version,refresh=False):
     check(bool(re.fullmatch(r'\d+\.\d+\.\d+',version)),'Versión inválida'); p=BASE/('v'+version); m=load(p/'manifest.json')
-    check(m['version']==version and m['base_path']==f'skills/si-datos-bi/v{version}' and m['schema_version']==1 and m['repo']=='paulcardel/sistemas-de-informacion' and m['ref']=='main' and m['orchestrator_protocol']==1,'Manifiesto incompatible')
+    check(m['version']==version and m['base_path']==f'skills/si-datos-bi/v{version}' and m['schema_version']==1 and m['repo']=='paulcardel/Base-de-datos-E-R-y-PBI' and m['ref']=='main' and m['orchestrator_protocol']==1,'Manifiesto incompatible')
     if refresh:
         m['archivos']=inventory(p); (p/'manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     check(m['archivos']==inventory(p),'Inventario/hash divergente')
@@ -54,4 +54,4 @@ def validate(version,refresh=False):
     print('7 INSERT SQL comparados con CSV: OK (SQLite, solo literales). SVG XML, inventario y rutas OK. No es prueba nativa PostgreSQL/M/DAX.')
     print(f'Release {version}: {len(m["archivos"])+1} archivos; {len(cat)} módulos; {sum(len(x["temas"]) for x in cat)} entradas base; {sum(len(x.get("alias_ampliados",[])) for x in cat)} grupos de alias ampliados.')
 if __name__=='__main__':
-    a=argparse.ArgumentParser(); a.add_argument('--version'); a.add_argument('--refresh',action='store_true'); args=a.parse_args(); ch=load(BASE/'stable.json'); v=ch['active_release']; check(ch['schema_version']==1 and ch['repo']=='paulcardel/sistemas-de-informacion' and ch['ref']=='main' and ch['base_path']==f'skills/si-datos-bi/v{v}' and ch['manifest']=='manifest.json' and ch['min_orchestrator_protocol']==1,'Canal inválido'); check(not args.refresh or args.version,'--refresh requiere --version explícita'); validate(args.version or v,args.refresh)
+    a=argparse.ArgumentParser(); a.add_argument('--version'); a.add_argument('--refresh',action='store_true'); args=a.parse_args(); ch=load(BASE/'stable.json'); v=ch['active_release']; check(ch['schema_version']==1 and ch['repo']=='paulcardel/Base-de-datos-E-R-y-PBI' and ch['ref']=='main' and ch['base_path']==f'skills/si-datos-bi/v{v}' and ch['manifest']=='manifest.json' and ch['min_orchestrator_protocol']==1,'Canal inválido'); check(not args.refresh or args.version,'--refresh requiere --version explícita'); validate(args.version or v,args.refresh)
